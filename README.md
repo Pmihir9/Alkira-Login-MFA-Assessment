@@ -119,7 +119,29 @@ regressions.
 - No automated test suite (see Testing Approach above).
 - No "forgot password" flow — out of scope per the spec's objective.
 
-## AI Usage
+## Screenshots
+### Login
+![Admin login](screenshots/admin_login.png)
 
+### MFA — Failed Attempt
+![MFA fail](screenshots/admin_MFA_Fail.png)
+
+### Protected Dashboard — Read/Write (Admin)
+![Admin dashboard](screenshots/admin_dashboard.png)
+
+### Login — Viewer
+![Viewer login](screenshots/viewer_login.png)
+
+### MFA — Successful Verification (Viewer)
+![Viewer MFA pass](screenshots/viewer_MFA_Pass.png)
+
+### Protected Dashboard — Read-Only (Viewer)
+![Viewer dashboard](screenshots/viewer_dashboard.png)
+
+Additional Screenshots avaliable to show
+
+## AI Usage
 This project was built collaboratively with Claude,Claude explained certain concepts such as 
 React hooks, Context API, route guarding that can be used for this project.
+
+
