@@ -121,22 +121,22 @@ regressions.
 
 ## Screenshots
 ### Login
-![Admin login](screenshots/admin_login.png)
+![Admin login](Screenshots/admin_login.png)
 
 ### MFA — Failed Attempt
-![MFA fail](screenshots/admin_MFA_Fail.png)
+![MFA fail](Screenshots/admin_MFA_Fail.png)
 
 ### Protected Dashboard — Read/Write (Admin)
-![Admin dashboard](screenshots/admin_dashboard.png)
+![Admin dashboard](Screenshots/admin_dashboard.png)
 
 ### Login — Viewer
-![Viewer login](screenshots/viewer_login.png)
+![Viewer login](Screenshots/viewer_login.png)
 
 ### MFA — Successful Verification (Viewer)
-![Viewer MFA pass](screenshots/viewer_MFA_Pass.png)
+![Viewer MFA pass](Screenshots/viewer_MFA_Pass.png)
 
 ### Protected Dashboard — Read-Only (Viewer)
-![Viewer dashboard](screenshots/viewer_dashboard.png)
+![Viewer dashboard](Screenshots/viewer_dashboard.png)
 
 Additional Screenshots avaliable to show
 
