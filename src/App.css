@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6fb;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  padding: 32px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.auth-card.wide {
+  max-width: 560px;
+}
+
+.auth-card h1 {
+  margin-top: 0;
+  font-size: 22px;
+  color: #1a1a2e;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.field input[aria-invalid="true"] {
+  border-color: #d33;
+}
+
+button {
+  width: 100%;
+  padding: 10px 12px;
+  background: #2952e3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+button:hover:not(:disabled) {
+  background: #1f3fb8;
+}
+
+button:disabled {
+  background: #b7bfd8;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  width: auto;
+  background: #eef0f7;
+  color: #333;
+}
+
+button.secondary:hover {
+  background: #dfe2ee;
+}
+
+button.danger {
+  width: auto;
+  background: #e34a4a;
+}
+
+button.danger:hover {
+  background: #c93a3a;
+}
+
+button.small-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.error-text {
+  color: #d33;
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.error-banner {
+  margin-bottom: 12px;
+}
+
+.muted {
+  color: #666;
+  font-size: 13px;
+}
+
+.muted.small {
+  font-size: 12px;
+}
+
+.protected-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.role-badge.rw {
+  background: #d9f2e3;
+  color: #1a7a44;
+}
+
+.role-badge.ro {
+  background: #fde8d0;
+  color: #a35b00;
+}
+
+.item-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.item-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
